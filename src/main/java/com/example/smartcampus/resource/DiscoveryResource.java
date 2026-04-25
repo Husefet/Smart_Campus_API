@@ -31,7 +31,7 @@ public class DiscoveryResource {
         Map<String, Object> response = new LinkedHashMap<>();
         response.put("apiName", "Smart Campus Sensor & Room Management API");
         response.put("version", "1.0");
-        response.put("author", "Tarik Aykan");
+        response.put("author", "Huseyin Efe Guzeldag");
         response.put("resources", resources);
         return response;
     }
