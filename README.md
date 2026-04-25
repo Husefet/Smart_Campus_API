@@ -139,9 +139,6 @@ All errors are returned in JSON:
 - `404 Not Found` for missing room/sensor resources (`ResourceNotFoundException`)
 - `500 Internal Server Error` for unexpected errors (`GlobalExceptionMapper`)
 
-## Video Demonstration Link
-
-- Publish your max-10-minute demo video and paste the final public URL here before submission.
 
 ## Coursework Theory Questions and Answers
 
